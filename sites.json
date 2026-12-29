@@ -1,0 +1,11 @@
+{
+  "sites": [
+    {
+      "name": "My site",
+      "url": "https://www.example.com/",
+      "pages": [],
+      "expect_text": "",
+      "ignore": []
+    }
+  ]
+}
